@@ -1,0 +1,315 @@
+import { FacebookIcon, Instagram, Twitter } from "lucide-react";
+import React from "react";
+
+const Footer = () => {
+  return (
+    <footer className="bg-gray-300 text-black py-8 sm:py-12 mt-10">
+      <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
+        {/* About / Trust Section */}
+        <div>
+          <p className="text-sm mb-2">
+            At Premique, we provide the trendiest fashion deals – purchase today
+            and stay connected with us for upcoming offers.
+          </p>
+          <h2 className="text-lg font-bold mb-2">Why Shop With Us?</h2>
+          <p className="text-sm leading-relaxed">
+            ✔ 100% Trusted Clothing Brand <br />
+            ✔ Premium Quality Products <br />✔ Thousands of Happy Customers
+          </p>
+          <h5 className="text-xl font-bold mb-6 sm:text-center xl:text-left dark:text-white mt-5">
+            Stay connected
+          </h5>
+          <div className="flex justify-center ">
+            <a
+              href="https://instagram.com/premique" // <-- yaha apna Insta username ka link
+              target="_blank" // new tab me open hoga
+              rel="noopener noreferrer" // security best practice
+              className="w-8 h-8 rounded-full text-center  ml-2 text-gray-600 dark:text-gray-300"
+            >
+              <Instagram />
+            </a>
+          </div>
+        </div>
+
+        {/* Quick Links */}
+        <div>
+          <h2 className="text-lg font-bold mb-2">Quick Links</h2>
+          <ul className="space-y-1 text-sm">
+            <li>
+              <a href="/about" className="hover:underline">
+                About Us
+              </a>
+            </li>
+            <li>
+              <a href="/faq" className="hover:underline">
+                Faqs
+              </a>
+            </li>
+            <li>
+              <a href="/" className="hover:underline">
+                Shop Now
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        {/* <div className="px-4 mt-4 sm:w-1/3 xl:w-1/6 sm:mx-auto xl:mt-0 xl:ml-auto">
+          <h5 className="text-xl font-bold mb-6 sm:text-center xl:text-left dark:text-white">
+            Stay connected
+          </h5>
+          <div className="flex sm:justify-center xl:justify-start">
+            <a
+              href=""
+              className="w-8 h-8 rounded-full text-center py-1 ml-2 text-gray-600 dark:text-gray-300"
+            >
+              <Instagram />
+            </a>
+          </div>
+        </div> */}
+
+        {/* Copyright */}
+        {/* Emotional Connect + Copyright */}
+        <div className="flex flex-col justify-center">
+          <p className="text-sm">"We care for your style & comfort."</p>
+          <p className="text-sm mt-2">
+            &copy; {new Date().getFullYear()} Premique. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
+
+// import React from "react";
+// import { Button } from "../ui/button";
+// import { FacebookIcon, Twitter, Youtube } from "lucide-react";
+// import { Link } from "react-router-dom";
+
+// const Footer = () => {
+//   return (
+//     <>
+//       <footer className="footer-1 bg-gray-100 dark:bg-zinc-900 py-8 sm:py-12 mt-10">
+//         <div className="container mx-auto px-4">
+//           <div className="sm:flex sm:flex-wrap sm:-mx-4 md:py-4">
+//             <div className="px-4 sm:w-1/2 md:w-1/4 xl:w-1/6">
+//               <h5 className="text-xl font-bold mb-6 dark:text-white">
+//                 Features
+//               </h5>
+//               <ul className="list-none footer-links">
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Cool stuff
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Random feature
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Team feature
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Stuff for developers
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Another one
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Last time
+//                   </a>
+//                 </li>
+//               </ul>
+//             </div>
+//             <div className="px-4 sm:w-1/2 md:w-1/4 xl:w-1/6 mt-8 sm:mt-0">
+//               <h5 className="text-xl font-bold mb-6 dark:text-white">
+//                 Resources
+//               </h5>
+//               <ul className="list-none footer-links">
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Resource
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Resource name
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Another resource
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Final resource
+//                   </a>
+//                 </li>
+//               </ul>
+//             </div>
+//             <div className="px-4 sm:w-1/2 md:w-1/4 xl:w-1/6 mt-8 md:mt-0">
+//               <h5 className="text-xl font-bold mb-6 dark:text-white">About</h5>
+//               <ul className="list-none footer-links">
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Team
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Locations
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Privacy
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Terms
+//                   </a>
+//                 </li>
+//               </ul>
+//             </div>
+//             <div className="px-4 sm:w-1/2 md:w-1/4 xl:w-1/6 mt-8 md:mt-0">
+//               <h5 className="text-xl font-bold mb-6 dark:text-white">Help</h5>
+//               <ul className="list-none footer-links">
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Support
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Help Center
+//                   </a>
+//                 </li>
+//                 <li className="mb-2">
+//                   <a
+//                     href="#"
+//                     className="border-b border-solid border-transparent hover:border-customGray hover:text-customGrborder-customGray dark:hover:text-gray-300"
+//                   >
+//                     Contact Us
+//                   </a>
+//                 </li>
+//               </ul>
+
+//             </div>
+          //   <div className="px-4 mt-4 sm:w-1/3 xl:w-1/6 sm:mx-auto xl:mt-0 xl:ml-auto">
+          //     <h5 className="text-xl font-bold mb-6 sm:text-center xl:text-left dark:text-white">
+          //       Stay connected
+          //     </h5>
+          //     <div className="flex sm:justify-center xl:justify-start">
+          //       <a
+          //         href=""
+          //         className="w-8 h-8 rounded-full text-center py-1 text-gray-600 dark:text-gray-300"
+          //       >
+          //         <FacebookIcon />
+          //       </a>
+          //       <a
+          //         href=""
+          //         className="w-8 h-8 rounded-full text-center py-1 ml-2 text-gray-600 dark:text-gray-300"
+          //       >
+          //         <Twitter />
+          //       </a>
+          //       <a
+          //         href=""
+          //         className="w-8 h-8 rounded-full text-center py-1 ml-2 text-gray-600 dark:text-gray-300"
+          //       >
+          //         <Youtube />
+          //       </a>
+          //     </div>
+          //   </div>
+          // </div>
+
+//           <div className="sm:flex sm:flex-wrap sm:-mx-4 mt-6 pt-6 sm:mt-12 sm:pt-12 border-t dark:border-gray-700">
+//             <div className="sm:w-full px-4 md:w-1/6">
+//               <strong className="dark:text-white">FWR</strong>
+//             </div>
+//             <div className="px-4 sm:w-1/2 md:w-1/4 mt-4 md:mt-0">
+//               <h6 className="font-bold mb-2 dark:text-white">Address</h6>
+//               <address className="not-italic mb-4 text-sm dark:text-gray-300">
+//                 Ambedkar Nagar, Barmasia
+//                 <br />
+//                 Deoghar, 814112
+//               </address>
+//             </div>
+//             <div className="px-4 sm:w-1/2 md:w-1/4 mt-4 md:mt-0">
+//               <h6 className="font-bold mb-2 dark:text-white">Free Resources</h6>
+//               <p className="mb-4 text-sm dark:text-gray-300">
+//                 Use our HTML blocks for <strong>FREE</strong>.<br />
+//                 <em>All are MIT License</em>
+//               </p>
+//             </div>
+//             <div className="px-4 md:w-1/4 md:ml-auto mt-6 sm:mt-4 md:mt-0">
+//               <Button className="px-4 py-2 dark:bg-gray-700 dark:text-white">
+//                 Get Started
+//               </Button>
+//             </div>
+//           </div>
+//         </div>
+//       </footer>
+//     </>
+//   );
+// };
+
+// export default Footer;
