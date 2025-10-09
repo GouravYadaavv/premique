@@ -21,7 +21,6 @@ import { Navigation, Pagination, Thumbs } from "swiper/modules"; // modules impo
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import ProductViewers from "@/components/custom/ProductViewers";
 import TrustBadges from "@/components/custom/TrustBadges";
 import { getVisitorId } from "@/lib/visitorId";
 import ProductSkeleton from "@/components/custom/ProductSkeleton";
@@ -277,7 +276,6 @@ const [productOriginalPrice, setProductOriginalPrice] = useState("");
   return (
     <>
       <div>
-        <ProductViewers productId={product?._id} />
 
         <main
           className="w-[93vw] lg:w-[70vw] flex flex-col sm:flex-row justify-start
