@@ -135,7 +135,7 @@ export default function LiveVisitors() {
       } catch {}
     };
 
-    fetchCount();
+    // fetchCount();
     const interval = setInterval(fetchCount, 5000);
     return () => clearInterval(interval);
   }, []);
@@ -150,19 +150,19 @@ export default function LiveVisitors() {
       {visible && (
         <div className="flex items-center gap-2 bg-gradient-to-r from-orange-500 to-red-500 text-white px-2 py-1 rounded-full shadow-lg">
           {/* Pulse dot */}
-          <div className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
+          {/* <div className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" /> */}
 
           {/* Count */}
-          <div className="flex gap-0.5 text-md font-bold tracking-wider">
+          {/* <div className="flex gap-0.5 text-md font-bold tracking-wider">
             {digits.map((digit, i) => (
               <Digit key={i} value={Number(digit)} />
             ))}
-          </div>
+          </div> */}
 
           {/* Label */}
-          <span className="ml-0 text-xs font-semibold uppercase opacity-90">
+          {/* <span className="ml-0 text-xs font-semibold uppercase opacity-90">
             Live
-          </span>
+          </span> */}
         </div>
       )}
 

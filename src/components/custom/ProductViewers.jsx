@@ -15,7 +15,7 @@ const Product = ({ productId }) => {
       } catch {}
     };
 
-    fetchViewers();
+    // fetchViewers();
     const interval = setInterval(fetchViewers, 5000); // refresh every 5s
     return () => clearInterval(interval);
   }, [productId]);
@@ -24,10 +24,10 @@ const Product = ({ productId }) => {
 
   return (
     <div className="p-4">
-      <div className="fixed top-22 right-4 bg-white shadow-lg border rounded-full px-3 py-1 flex items-center gap-1 text-sm font-medium text-gray-700 z-60">
+      {/* <div className="fixed top-22 right-4 bg-white shadow-lg border rounded-full px-3 py-1 flex items-center gap-1 text-sm font-medium text-gray-700 z-60">
         <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
         {viewers} viewing
-      </div>
+      </div> */}
     </div>
   );
 };

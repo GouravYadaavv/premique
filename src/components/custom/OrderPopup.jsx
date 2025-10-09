@@ -18,7 +18,7 @@ export default function OrderPopup() {
       } catch {}
     };
 
-    fetchPopup();
+    // fetchPopup();
     const interval = setInterval(fetchPopup, 10000); // 10 sec interval
     return () => clearInterval(interval);
   }, []);
@@ -34,14 +34,14 @@ export default function OrderPopup() {
         ${visible ? "translate-y-0 opacity-100" : "translate-y-20 opacity-0"}
       `}
     >
-      <p className="text-sm text-gray-700">
+      {/* <p className="text-sm text-gray-700">
         <span className="font-semibold">{popup.name}</span> from {popup.city}{" "}
         {popup.offer}{" "}
         <span className="font-semibold text-orange-600">
           {popup.product.title}
         </span>{" "}
         🎉
-      </p>
+      </p> */}
     </div>
   );
 }
